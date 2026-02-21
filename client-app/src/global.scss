@@ -1,0 +1,88 @@
+/* Global CSS */
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+@import "leaflet/dist/leaflet.css";
+
+/* PREMIUM UI ENHANCEMENTS */
+:root {
+  --ion-color-primary: #4a69bd;
+  --ion-color-primary-rgb: 74, 105, 189;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #415ca6;
+  --ion-color-primary-tint: #5c78c4;
+}
+
+body {
+  background: #f4f7f6;
+  font-family: 'Inter', sans-serif !important;
+}
+
+ion-toolbar {
+  --background: linear-gradient(135deg, #4a69bd 0%, #1e3799 100%);
+  --color: white;
+  --border-width: 0;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+}
+
+ion-title {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+ion-card {
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+  border: none;
+  margin: 16px;
+  background: white;
+}
+
+ion-item {
+  --border-radius: 12px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  margin-bottom: 8px;
+  --background: transparent;
+  
+  &::part(native) {
+    background: transparent;
+  }
+}
+
+ion-button {
+  --border-radius: 14px;
+  --box-shadow: 0 4px 15px rgba(74, 105, 189, 0.25);
+  font-weight: 600;
+  height: 48px;
+  text-transform: none;
+  margin-top: 10px;
+}
+
+ion-input, ion-textarea {
+  --background: #f9fbfb;
+  --padding-start: 16px !important;
+  --padding-end: 16px !important;
+  --border-radius: 12px;
+  margin-top: 10px;
+  border: 1px solid #e1e8e7;
+  transition: 0.3s;
+  
+  &:focus-within {
+     border-color: #4a69bd;
+     box-shadow: 0 0 0 3px rgba(74, 105, 189, 0.1);
+  }
+}
+
+.leaflet-default-icon-path {
+    background-image: url(https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon.png);
+}
